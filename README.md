@@ -8,7 +8,7 @@ I build AI systems from two perspectives: hands-on systems engineering and enter
 - **[aiagentdir.com](https://aiagentdir.com)** — Companion AI Agent Directory & Agent Harness List comparing 41 leading AI agents (OpenAI Dots, Claude Duet, OpenClaw, Meta Muse, Grok Bot, Claude Code, Cursor, etc.) with honest pros, cons, and direct links.
 - **[chonkydb.com](https://chonkydb.com)** — Custom unified knowledge runtime in Rust combining vector, graph, full-text, temporal, spatial, and hash indices for AI agent memory.
 - **[2084.io](https://2084.io)** — Independent EU-based AI lab.
-- **[ownz.io](https://ownz.io)** — Humans-only, bot-free social media (on-device verification, text only).
+- **[ownz.io](https://ownz.io)** — Humans-only, bot-free social network built as an EU alternative to Reddit and X (speak out loud or type on camera, on-device verification, only text goes public).
 
 #### Selected Open Source
 
